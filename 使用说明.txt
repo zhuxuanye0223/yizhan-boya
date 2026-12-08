@@ -1,0 +1,13 @@
+一站博雅 V15 PWA 安装版（基于 V14）
+
+保留 V14 的 HTML、登录、论坛、Logo GIF、V7 开场书写动画和图片微缩放效果。
+新增 manifest.webmanifest、sw.js、icon-192.png、icon-512.png 及网页头部 PWA 安装配置。
+
+上传方式：将本包中所有文件放入 GitHub 同一分支的根目录；不要只上传 ZIP。
+通过 Netlify 将分支发布到当前项目后，现有 .netlify.app 网址不变。
+在 iPhone：Safari 打开公开 HTTPS 网址 → 分享 → 加入主画面（或“添加到主屏幕”）。
+Android Chrome：打开网址 → 菜单 → 安装应用/添加到主屏幕。
+
+本版本只新增 PWA 安装能力；不自动解决已有 Supabase 邮件限流、注册触发器、登录/数据库权限等问题。
+安装到桌面不等于原生 App Store 应用，也不能让网页直接创建 iPhone 时钟闹钟。
+为了防止显示旧账号内容或过期页面，Service Worker 只缓存公开的背景、Logo 等图片；登录与论坛仍需要联网。
